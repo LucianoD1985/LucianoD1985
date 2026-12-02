@@ -1,6 +1,6 @@
 # 👋 ¡Hola! Soy Luciano Marañón, FullStack Developer 🚀
 
-¡Bienvenido! 🙌 Soy un desarrollador FullStack en aprendizaje continuo. Me gusta especialmente el **backend**: diseñar APIs REST y pensar la arquitectura cliente-servidor.
+¡Bienvenido! 🙌 Soy un FullStack Developer. Me gusta especialmente el **backend**: diseñar APIs REST y pensar la arquitectura cliente-servidor.
 
 ---
 
